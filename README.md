@@ -11,6 +11,46 @@ wouldn't exist.
 Lichborne downloads this folder from GitHub, so a map fixed here reaches
 players without a new Lichborne release.
 
+## What the DaMaps Editor does
+
+**DaMaps Editor** is a small Windows program for making and changing the maps
+behind Da'Maps.
+
+- **Draw maps:** place rooms, link them with exits, add place names, and add
+  floors for upstairs and downstairs.
+- **Room details:** give each room its in-game title and description, which is
+  how Da'Maps knows where you are. Rooms can also be doorways onto other maps.
+- **Pictures:** draw links as roads, dirt paths, bridges or rivers, and give
+  buildings roofs. **Make picture** turns that into the image players see
+  under the map.
+- **Light background:** View → Light background lets you work in a light look,
+  and shows pictures the way Lichborne shows them on a light theme. Saved
+  pictures are the same either way.
+- **Genie maps:** File → Import Genie map… starts a map from an existing Genie
+  map.
+
+**⇩ Latest maps**
+
+- Downloads the newest official maps from this repository into your map
+  folder.
+- A map you've changed yourself is only replaced if you say yes.
+- If an official map was renamed here, your copy follows the new name.
+
+**Help → Check for updates…**
+
+- Looks here for a newer version of the editor. It also checks on its own a
+  few seconds after the editor opens.
+- If there is one, **Update now** downloads it, closes the editor, installs the
+  update and reopens the editor, usually within a few seconds.
+- Most updates are small and quick. Occasionally one needs the full installer,
+  which the editor downloads and runs for you.
+
+**Sharing a map**
+
+- Save the map (a `.damap` file) and its picture.
+- Send them to whoever looks after the maps, so they can be added to Da'Maps
+  for everyone.
+
 ## What's here
 
 - `maps/` holds one `.damap` file per map, made and changed in the DaMaps
@@ -23,7 +63,7 @@ players without a new Lichborne release.
   each one in its map's `art` list, so a map and its picture change together.
   Push the `.damap` and its picture in the same commit.
 
-## The DaMaps Editor
+## Installing the DaMaps Editor
 
 Download the newest **DaMaps Editor** from
 [Releases](https://github.com/Kaesken/Da-Maps/releases) (`DaMaps-Editor-Setup-<version>.exe`).
