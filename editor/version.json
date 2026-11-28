@@ -1,8 +1,8 @@
 {
- "version": "1.3.6",
+ "version": "1.3.7",
  "electron": "45.2.2",
- "size": 443101,
- "sha256": "4fec03123a15d283438b4b996a8625b293ff4216349eb590e995e08ce57dc8a7",
- "notes": "New: Raised roof, for upper storeys with their own roof on top. Unlink rooms by Ctrl-dragging with the Link tool, or select them and click Unlink them.",
+ "size": 442703,
+ "sha256": "1260ec01d5e8858e238bb40f8dbc6f3294c10580176f61ee76e4bad8c1363c79",
+ "notes": "Small fix to the raised roof.",
  "full": false
 }
