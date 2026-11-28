@@ -82,6 +82,10 @@
    "sha": "e05374bab75bf1f1e210897159c6180b02dfd93a"
   },
   {
+   "name": "Crossing.damap",
+   "sha": "1c6f8a706bb0a5a793b778b4fc29554246be1ef0"
+  },
+  {
    "name": "Crossing_East_Gate.damap",
    "sha": "083e337a728f2d42cff665308a08a07d01e1b5ba"
   },
@@ -396,10 +400,6 @@
   {
    "name": "The_Arch.damap",
    "sha": "d51b99b05bf114ce2b77d682787c054859fb4e51"
-  },
-  {
-   "name": "The_Crossing.damap",
-   "sha": "1c6f8a706bb0a5a793b778b4fc29554246be1ef0"
   },
   {
    "name": "The_Grey_Raven_Prison.damap",
