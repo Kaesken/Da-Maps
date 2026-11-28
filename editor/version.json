@@ -1,8 +1,8 @@
 {
- "version": "1.3.4",
+ "version": "1.3.5",
  "electron": "45.2.2",
- "size": 440592,
- "sha256": "a224dea0ba6c001617ed08526816757f83c27034655ac7c8472587763b1418ad",
- "notes": "New: View → Light background, for working in a light look. Pictures are previewed the way Lichborne shows them on a light theme, and still saved normally. \"Latest maps\" now follows an official map when its file is renamed.",
+ "size": 441110,
+ "sha256": "7a9b66ff8e735467d5822e0376fa4b779185f1293a014d1a066085fd44f335d1",
+ "notes": "The Delete key now removes the selected room, even right after placing it.",
  "full": false
 }
