@@ -1,8 +1,8 @@
 {
- "version": "1.3.3",
+ "version": "1.3.4",
  "electron": "45.2.2",
- "size": 436896,
- "sha256": "6fed8bfa8fbfcf3cbc3426e3a9c56fa8b31457f73954074959ddef7090adbeec",
- "notes": "In Room mode, clicking the selected room again now deselects it. Updating now finishes properly and reopens the editor by itself.",
+ "size": 440592,
+ "sha256": "a224dea0ba6c001617ed08526816757f83c27034655ac7c8472587763b1418ad",
+ "notes": "New: View → Light background, for working in a light look. Pictures are previewed the way Lichborne shows them on a light theme, and still saved normally. \"Latest maps\" now follows an official map when its file is renamed.",
  "full": false
 }
