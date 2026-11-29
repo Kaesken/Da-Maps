@@ -62,7 +62,7 @@ Select several rooms and the side panel offers:
 
 ## Moving things precisely
 
-- **Snap** (toolbar): rooms and labels snap to a 5, 10 or 20 grid when placed or moved. 10 is the default; rooms are 8 across and usually 20 apart. Hold **Alt** while placing or dragging to ignore the grid.
+- **Snap** (toolbar): rooms and labels snap to a 5, 10 or 20 grid when placed or moved. 5 is the default, and the editor remembers what you pick; rooms are 8 across and usually 20 apart. Hold **Alt** while placing or dragging to ignore the grid.
 - **Arrow keys** nudge the selection by one grid step. **Shift+arrow** nudges five steps.
 - In a room's panel you can type an exact **X** and **Y**.
 

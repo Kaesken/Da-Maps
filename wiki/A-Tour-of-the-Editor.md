@@ -21,7 +21,7 @@ From left to right:
 | **as** | What new links are drawn as in the picture: plain link, Road, Dirt path, Bridge (wood), Bridge (stone) or River. Remembered between sessions. |
 | **Floor** | Which floor you're looking at, with its room count, e.g. *Ground floor (35)*. |
 | **+ Floor** | Starts a new, empty floor above the highest one. |
-| **Snap** | Rooms snap to this grid when you place or move them: Off, 5, 10 (the usual) or 20. Hold **Alt** to place freely. |
+| **Snap** | Rooms snap to this grid when you place or move them: Off, 5 (to start with), 10 or 20. Your choice is remembered. Hold **Alt** to place freely. |
 | **⤢ Fit** (F) | Zooms to show the whole floor. |
 | **🖼 Picture** (P) | Shows or hides the painted picture under the rooms. |
 | **🖌 Make picture** | Paints every floor again. Saving already paints the floors that changed. See [Pictures](Pictures.md). |
