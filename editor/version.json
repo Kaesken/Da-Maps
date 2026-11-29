@@ -1,8 +1,8 @@
 {
- "version": "1.3.8",
+ "version": "1.3.9",
  "electron": "45.2.2",
- "size": 443176,
- "sha256": "7ef3f4cd897e0ea49d0b53834ab3c5a6ab037b2ac466403168356b394a56187a",
- "notes": "Raised roofs now sit on top of the roof below them, with no gap between.",
+ "size": 443517,
+ "sha256": "97af63f8e11ad8782b279b54005bdeb8192e36a49e3375faae2051005e4b9563",
+ "notes": "With several rooms selected, click one to keep just that one. Click and drag still moves them all.",
  "full": false
 }
