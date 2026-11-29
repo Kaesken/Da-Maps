@@ -1,8 +1,8 @@
 {
- "version": "1.3.7",
+ "version": "1.3.8",
  "electron": "45.2.2",
- "size": 442703,
- "sha256": "1260ec01d5e8858e238bb40f8dbc6f3294c10580176f61ee76e4bad8c1363c79",
- "notes": "Small fix to the raised roof.",
+ "size": 443176,
+ "sha256": "7ef3f4cd897e0ea49d0b53834ab3c5a6ab037b2ac466403168356b394a56187a",
+ "notes": "Raised roofs now sit on top of the roof below them, with no gap between.",
  "full": false
 }
