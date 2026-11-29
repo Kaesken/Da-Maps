@@ -54,6 +54,8 @@ The coloured squares give a room a meaning on the map, using the same colours as
 
 - **Lich room #:** leave this **blank**. Da'Maps matches every room to Lich's own map by itself, and the number it matched shows here in grey, with the Lich room's title underneath. Only type a number if Da'Maps picked the wrong Lich room: what you type overrides the match. See [Lich room numbers](#lich-room-numbers) below.
 
+- **Indoor / Outdoor:** what Lichborne's Room panel says about the room. **Automatic** (the default) takes it from Lich's map when the room is matched to a Lich room, and otherwise from the room's roof: a room with a roof is indoor. The Automatic choice says which it's using, e.g. *Automatic: Indoor (it has a roof)*. Pick **Indoor** or **Outdoor** only if that's wrong. Select several rooms to set them all at once.
+
 ## Lich room numbers
 
 Da'Maps finds every room's place in Lich's own map, so it can walk you there with `;go2` and show what Lich knows about it. The editor shows you the result:
