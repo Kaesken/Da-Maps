@@ -24,6 +24,7 @@ From left to right:
 | **Snap** | Rooms snap to this grid when you place or move them: Off, 5, 10 (the usual) or 20. Hold **Alt** to place freely. |
 | **⤢ Fit** (F) | Zooms to show the whole floor. |
 | **🖼 Picture** (P) | Shows or hides the painted picture under the rooms. |
+| **👁 Preview** | Opens the map the way Lichborne shows it. See [Preview](#preview) below. |
 | **⇩ Latest maps** | Downloads the newest official maps. See [Getting maps](Getting-Maps.md). |
 | **↶ ↷** | Undo (Ctrl+Z) and redo (Ctrl+Y). |
 | **Save** | Saves the map (Ctrl+S). |
@@ -72,7 +73,7 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 |---|---|
 | **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Show saved maps folder · Choose Lich folder… · Quit |
 | **Edit** | Undo · Redo · Select all rooms on this floor · Delete selected |
-| **View** | Fit map to window · **Light background** · **Show Lich room numbers** · full screen · developer tools |
+| **View** | Fit map to window · **Light background** · **Show Lich room numbers** · **Preview in Lichborne…** · full screen · developer tools |
 | **Help** | How to use the editor · Check for updates… · About DaMaps Editor |
 
 **Help → How to use the editor** opens a short built-in guide (it also opens the first time you start the editor). Click **Got it** to close it.
@@ -84,3 +85,14 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 **View → Light background** switches the whole editor to a light look. The map's picture is shown brightened, the same way Lichborne shows it to players who use a light theme, so you can see how your roads and roofs will look for them. **It only changes what you see**: pictures are always saved the normal way. The editor remembers your choice.
 
 ![The light background](images/light.png)
+
+### Preview
+
+**👁 Preview** (or **View → Preview in Lichborne…**) opens a second window showing your map exactly as Lichborne's Da'Maps would show it if the map were added to the official maps: Lichborne's own map view, its labels and room colors, and a freshly painted picture. Unsaved changes are included.
+
+- It follows your background: Lichborne's dark theme normally, its light theme with **Light background** on.
+- It's for **looking only**. Clicking rooms doesn't walk anywhere.
+- After changing the map, click **Update** in the preview to see the change.
+- It opens on a room Da'Maps matched to Lich. A brand-new area with no matched rooms is opened through **Global**, the way a player would find it, and its rooms show as **?** until they match.
+
+![The preview](images/preview.png)

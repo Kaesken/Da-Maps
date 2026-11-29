@@ -14,7 +14,8 @@ Run through this quick list:
 4. **Doorways** point at the right maps.
 5. **The picture is up to date**, if the map has one. If the panel says the picture is older than the map, click **Make picture**.
 6. **The link name and map id** are unchanged, if you edited an existing map. Doorways on other maps depend on the link name.
-7. **Save.**
+7. **Look at it in 👁 Preview**, in both the dark and the light background. That's how players will see it.
+8. **Save.**
 
 ## What to send
 
