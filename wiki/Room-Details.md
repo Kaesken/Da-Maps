@@ -1,0 +1,83 @@
+# Room details
+
+[← Wiki home](README.md)
+
+Click a room with the **Select** tool and the side panel shows everything about it.
+
+<img src="images/room-panel.png" alt="A room's panel" width="378">
+
+## Title and description
+
+These two matter most. **Da'Maps finds where a player is by matching the room they're standing in against these**, so copy them from the game exactly.
+
+- **Title:** the room title as the game shows it, **without the square brackets**. In the game you see `[Riverbend, Market Road]`; type `Riverbend, Market Road`.
+- **Description:** the room description, as the game shows it. If the room has more than one (a different description by day and by night, say), put each one **on its own line**.
+
+Spelling, capitals and punctuation all count. Copying straight from the game window is the safest way.
+
+> When you place a new room, the cursor goes straight into its Title box, so you can type the title and move on.
+
+## Colour
+
+The coloured squares give a room a meaning on the map, using the same colours as the Genie map community and Lichborne's map legend. Hover over a swatch to see what it means. The first swatch (with the red slash) means *no colour*.
+
+| Colour | Means |
+|---|---|
+| Magenta | Transport (portal, ferry…) |
+| Bright green | Interesting room |
+| Orange | Guildleader |
+| Teal | Auto-healer |
+| Red | Shop |
+| Yellow | Stat training |
+| Blue | Water (swimming) |
+| Navy | Underwater (drowning) |
+| Amber | Obstacle (roundtime) |
+| Brown | Mining |
+| Green | Lumberjacking |
+| Tan | Ranger trailhead |
+| Cyan | Player housing |
+| Lavender | Shrine (pilgrim badge) |
+| Dark purple | Depart room |
+| Purple | Favor altar |
+
+## Position
+
+- **X** and **Y:** where the room sits on the map. Rooms are usually 20 apart. Dragging the room changes these for you.
+- **Floor:** 0 is the ground floor, 1 is upstairs, -1 is below. Changing it moves the room to that floor. See [Floors](Floors.md).
+
+## Extra
+
+- **Other names:** other names people search for this room by, one per line. A shop's name is a good one: *general store* for *Mirela's General Store*.
+- **Doorway to:** makes the square a **doorway onto another map** (it gets a pink dashed outline). Pick the map from the list, which shows the maps in your maps folder by name. **Open** jumps straight to that map. A doorway to a map you don't have shows as *(not in your map folder)*. It still works for players, the editor just can't open it for you.
+
+  <img src="images/doorway.png" alt="A doorway room" width="378">
+
+- **Lich room #:** leave this **blank**. Da'Maps matches every room to Lich's own map by itself. Only fill it in if Da'Maps matches this room to the wrong Lich room; then type the right Lich room number here to override it.
+
+## Picture
+
+- **Roof:** puts a roof on the room in the map's picture.
+- **Raised roof (upper storey):** shown when Roof is ticked. Gives the room its own roof on top of the roof it joins.
+- **Path to #N:** one list per room this room is linked to, setting what the path between them is drawn as: plain link (not drawn), Road, Dirt path, Bridge (wood), Bridge (stone) or River. Hover over it to see which room #N is.
+
+All of this is explained on the [Pictures](Pictures.md) page.
+
+## Exits
+
+At the bottom of the panel is the room's exits table, one row per way out of the room.
+
+<img src="images/exits.png" alt="A room's exits" width="378">
+
+| Column | What it is |
+|---|---|
+| **Way** | The direction or kind of exit: north, northeast, east, southeast, south, southwest, west, northwest, up, down, out, go, or climb. |
+| **Command** | What the player types to take it, e.g. `east`, `go door`, `climb ladder`. |
+| **To #** | The room number it leads to. **0** means somewhere not on this map. Hover to see the room's title. A red border means there's no room with that number. |
+| **👁** | **Hidden:** tick it for a real exit that shouldn't be drawn as a line on the map. |
+| **✕** | Removes the exit. |
+
+The **Link** tool fills this table in for you. Use it by hand for the special exits: doors, ladders, stairs, gates, "go river". **+ Add exit** adds a row. Changing the **Way** also updates the **Command**, unless you'd typed your own command.
+
+Exits only go one way. If you add *go door* from the street into a shop by hand, add *out* (or similar) from the shop back to the street too.
+
+**Delete room** at the bottom deletes the room and every exit leading to it.

@@ -1,0 +1,99 @@
+# Pictures
+
+[← Wiki home](README.md)
+
+Every Da'Maps map can have a **picture**: a painted background of roads, dirt paths, bridges, rivers and roofs that players see under the rooms. You don't paint it by hand. You tell the editor what each path **is** and which rooms are **buildings**, and it paints the picture for you with a set of hand-made brushes.
+
+![A village's picture in the editor](images/canvas-picture.png)
+
+Press **🖼 Picture** (or **P**) to show or hide the picture while you work. It redraws a moment after every change.
+
+## Paths: roads, dirt, bridges and rivers
+
+Every link between two rooms can be drawn as one of:
+
+| Surface | Looks like |
+|---|---|
+| **plain link** | Nothing. Just the line on the map. This is the default. |
+| **Road** | Cobbled stone road |
+| **Dirt path** | A rutted earth track |
+| **Bridge (wood)** | Wooden planks |
+| **Bridge (stone)** | A stone arch |
+| **River** | Flowing water |
+
+Linked rooms with the same surface become **one smooth curve** through all of them, not a string of straight pieces. Where roads meet, the straightest pair carries on through.
+
+![Road, wooden bridge and river, close up](images/bridge-dark.png)
+
+There are three ways to set a surface:
+
+1. **Before drawing:** pick the surface in the toolbar's **as** list, then draw links with the **Link** tool. Every new link gets that surface. This is the fastest way to lay down a whole road.
+2. **For a stretch:** select the rooms (a box drag works well for a street), and choose a surface in the panel's **Path between them**.
+3. **One path at a time:** select a room and use its **Path to #N** lists in the Picture section.
+
+A bridge over a river: draw the river as its own chain of rooms passing under the road, and give the road's links across it **Bridge (wood)** or **Bridge (stone)**. Bridges are drawn above rivers, roads and dirt paths.
+
+## Roofs
+
+Tick **Roof** on a room to put a roof on it. **Linked rooms with a roof share one roof**, shaped to all of them, with its ridge running from room to room. That's how a four-room inn gets one big roof instead of four little ones.
+
+- To roof several rooms at once, select them and click **Give them a roof**. **No roof** takes the roofs off.
+- To keep two buildings that stand side by side **separate**, make sure their rooms aren't linked to each other. Use the street, or a door room with no roof, between them.
+
+## Raised roofs
+
+For an **upper storey**, like a tower or a taller wing, tick **Raised roof (upper storey)** on its rooms (it appears once Roof is ticked). Those rooms:
+
+- get **their own roof**, drawn standing **on top of** the roof they join, with a deeper shadow so it looks taller;
+- **stay linked** to the rest of the building;
+- sit **on** the lower roof, which carries on underneath them, so there's never a gap.
+
+| Dark | Light background |
+|---|---|
+| ![Raised roof, dark](images/roofs-dark.png) | ![Raised roof, light](images/roofs-light.png) |
+
+The Silver Swan Inn above has a four-room roof and a raised stair tower on its right. To do several rooms at once, select them and click **Raise their roof** (or **Lower their roof**).
+
+<img src="images/raised-panel.png" alt="A raised room's panel" width="378">
+
+## Making the picture
+
+When it looks right:
+
+1. **Save** the map. The picture is saved beside it, so the map needs a home first. The editor saves for you if you forget.
+2. Click **empty space** to see the map's panel.
+3. Click **Make picture**.
+
+The editor paints **every floor** that has paths or roofs and saves one picture per floor:
+
+| | |
+|---|---|
+| **Where** | An `art` folder beside your maps (`Documents\DaMaps\art`). If your map is in the Da'Maps repository's `maps` folder, it's the repository's own `art` folder. **Show art folder** opens it. |
+| **Named** | After the map's link name: `Riverbend.webp`, or `Riverbend@1.webp`, `Riverbend@-1.webp`… when there are several floors. |
+| **Format** | WebP, transparent wherever nothing is drawn, so the map's background shows through. Small enough for players to download quickly. |
+
+The map remembers its pictures. Save the map afterwards (the editor does this for you).
+
+### Is my picture up to date?
+
+The map panel's **Picture** section tells you, floor by floor:
+
+| It says | Meaning |
+|---|---|
+| **no picture yet** | You haven't made one. |
+| **✓ picture up to date** | The picture matches the map. |
+| **⚠ picture is older than the map. Make it again.** | You've moved rooms or changed paths or roofs since. Click **Make picture** again. |
+| **✓ has a picture painted outside the editor** | Someone painted this picture by hand (like the Crossing's). The editor leaves it alone, and asks before ever replacing it. |
+| **⚠ has a picture but nothing to draw any more** | The floor lost all its paths and roofs. Making pictures again removes the old one. |
+
+## The light background
+
+Some players use Lichborne in a light theme, and on a light background Lichborne shows pictures **brightened**, with their colours strengthened, so roads, bridges, rivers and roofs still stand apart.
+
+**View → Light background** lets you see exactly that while you work: the editor turns light, and the picture is shown brightened the same way.
+
+| Dark | Light background |
+|---|---|
+| ![Bridge, dark](images/bridge-dark.png) | ![Bridge, light](images/bridge-light.png) |
+
+**This only changes what you see.** **Make picture** always saves the normal picture, whichever background you're working on, and Lichborne brightens it for light-theme players by itself.

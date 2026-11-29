@@ -4,3 +4,6 @@ art/** export-ignore
 
 # The DaMaps Editor (its small update) is not part of the maps download either.
 editor/** export-ignore
+
+# The editor wiki (pages and screenshots) is for people, not for Lichborne.
+wiki/** export-ignore
