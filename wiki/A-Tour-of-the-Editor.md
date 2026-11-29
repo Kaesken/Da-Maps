@@ -40,6 +40,7 @@ This is where you draw. What you see:
 - **A pink dashed outline** is a doorway to another map.
 - **▲ and ▼** inside a room mean it has an exit up or down to another floor.
 - **Solid lines** are exits both ways. **Dashed lines** go one way only.
+- **Line colours** match Lichborne's: **grey** for compass moves (n, ne, e…), **orange** for a climb, **green** for any other move (go, up, down, out, swim…). With Light background on, climbs are blue.
 - **Gold text** is a place name (label).
 - **A small number on a room** is the Lich room it's matched to; a **?** in a dashed amber outline means no match. See [Lich room numbers](Room-Details.md#lich-room-numbers).
 - **Underneath** is the map's picture: roads, rivers, bridges and roofs (when 🖼 Picture is on).
