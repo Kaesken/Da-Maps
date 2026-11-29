@@ -1,8 +1,8 @@
 {
- "version": "1.3.14",
+ "version": "1.3.15",
  "electron": "45.2.2",
- "size": 3766168,
- "sha256": "8efc3b973c00f23ac7deb65d41be16f181c29e7fddb85f78ed638ab7ce4f255f",
- "notes": "Lakes and ponds now have soft edges instead of a sandy shore, and there's a new Soft pool. Materials stay sharp in the editor, move instantly, and no longer slow the editor down when it starts.",
+ "size": 3768134,
+ "sha256": "197fdb9a113dff076abf177384670ffe2ea67869e595c4c9c55ea0f3e8f44859",
+ "notes": "Copy and paste materials: Ctrl+C copies the selected one and Ctrl+V pastes it where the pointer is, the same size and turn. A note now pops up when the map is saved.",
  "full": false
 }
