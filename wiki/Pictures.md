@@ -23,7 +23,7 @@ Every link between two rooms can be drawn as one of:
 
 Linked rooms with the same surface become **one smooth curve** through all of them, not a string of straight pieces. Where roads meet, the straightest pair carries on through.
 
-**Roads and dirt paths turn sharply on the grid.** Where a road goes north, south, east or west and then turns onto another of those directions, it makes a clean corner, like a city street. Wherever it runs at an angle, it still curves smoothly. Rivers always curve.
+**Roads and dirt paths turn sharply on the grid.** A stretch of road that runs north, south, east or west is always dead straight, and where it turns onto another of those directions it makes a clean corner, like a city street. A stretch that runs at an angle curves smoothly into and out of the straight stretches beside it. Rivers always curve.
 
 ![Road, wooden bridge and river, close up](images/bridge-dark.png)
 
