@@ -1,8 +1,8 @@
 {
- "version": "1.3.9",
+ "version": "1.3.10",
  "electron": "45.2.2",
- "size": 443517,
- "sha256": "97af63f8e11ad8782b279b54005bdeb8192e36a49e3375faae2051005e4b9563",
- "notes": "With several rooms selected, click one to keep just that one. Click and drag still moves them all.",
+ "size": 463151,
+ "sha256": "8fc68a48f126f1f3a031bc6ae4e016e32673f9640d4f3753330dba28253ab8e4",
+ "notes": "Rooms now show the Lich room Da'Maps matches them to, with a ? for rooms it can't match. Every problem in the map's Check has a Show button that takes you to those rooms.",
  "full": false
 }
