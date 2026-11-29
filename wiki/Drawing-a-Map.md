@@ -42,6 +42,7 @@ New links take the surface chosen in the toolbar's **as** list (plain link, Road
 - **Click empty space** to put a place name there. It starts as *Place name*, with the text ready for you to type over.
 - **Drag a place name** to move it (with any tool but Link).
 - **Click a place name** to edit its text or position, or delete it, in the side panel.
+- **Place names look the same as in Lichborne**: the same size and letters, so if two names don't overlap in the editor, they won't overlap for players.
 
 ## Doing things to several rooms at once
 
