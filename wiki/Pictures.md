@@ -62,7 +62,7 @@ The Silver Swan Inn above has a four-room roof and a raised stair tower on its r
 
 | Group | What's in it |
 |---|---|
-| **Water** | Lakes and ponds |
+| **Water** | Lakes, ponds and a soft pool, with soft edges that fade into the ground |
 | **Plaza** | Plazas (one with a fountain), market stalls, tents and a cart |
 | **Docks** | Piers and docks of every shape |
 | **Other** | Cemeteries |
