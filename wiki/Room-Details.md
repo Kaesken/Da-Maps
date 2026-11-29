@@ -52,7 +52,26 @@ The coloured squares give a room a meaning on the map, using the same colours as
 
   <img src="images/doorway.png" alt="A doorway room" width="378">
 
-- **Lich room #:** leave this **blank**. Da'Maps matches every room to Lich's own map by itself. Only fill it in if Da'Maps matches this room to the wrong Lich room; then type the right Lich room number here to override it.
+- **Lich room #:** leave this **blank**. Da'Maps matches every room to Lich's own map by itself, and the number it matched shows here in grey, with the Lich room's title underneath. Only type a number if Da'Maps picked the wrong Lich room: what you type overrides the match. See [Lich room numbers](#lich-room-numbers) below.
+
+## Lich room numbers
+
+Da'Maps finds every room's place in Lich's own map, so it can walk you there with `;go2` and show what Lich knows about it. The editor shows you the result:
+
+- **The small number under each room** is the Lich room it matches. It's worked out exactly the way Lichborne does it, from the room's title, description and exits, so what you see in the editor is what players get.
+- **A ? with a dashed amber outline** means the room didn't match any Lich room. Usually its title or description doesn't quite match the game; fix that and the number appears. If Lich itself doesn't know the room, it will stay a ?, and that's fine: players still see it, they just can't `;go2` to it.
+- **An amber number** is one you typed into **Lich room #** yourself.
+- **The room's panel** says it in words: *Matched to Lich room #752: The Crossing, Lunat Shade Road.*
+
+![Lich room numbers under the rooms of the Crossing, with a few unmatched rooms](images/lich-numbers.png)
+
+<img src="images/lich-room-panel.png" alt="A room's panel with its matched Lich room" width="366">
+
+The map's panel (click empty space) shows how many rooms matched, and **Show unmatched** selects the ones that didn't.
+
+The editor reads Lich's map straight from your Lich install (usually `C:\Ruby4Lich5\Lich5`). It only ever reads it. If Lich is somewhere else, use **File → Choose Lich folder…**. **View → Show Lich room numbers** hides the numbers when you want a clean view.
+
+Nothing about this is saved into the map. The numbers are worked out fresh, so if Lich's map gains a room later, players get the new match without the map changing.
 
 ## Picture
 

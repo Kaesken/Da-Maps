@@ -70,6 +70,6 @@ Click empty space on the map to see the map's settings in the side panel:
 |---|---|
 | **Name** | The map's name as players see it, e.g. *Riverbend*. |
 | **Link name** | How Da'Maps and other maps' doorways know this map, e.g. `Riverbend.xml`. **Not** the file name. |
-| **Map id** | A short id Da'Maps uses to remember where you were. |
+| **Map id** | A short id Lichborne uses behind the scenes to tell maps apart and to remember where you were on each one. Players never see it or need to know it. Every map needs a different one. |
 
 You can rename the `.damap` file however you like. **On an existing map, leave the link name and map id as they are**: doorways on other maps point at the link name, and changing it breaks them.

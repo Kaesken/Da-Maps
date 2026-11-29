@@ -40,6 +40,7 @@ This is where you draw. What you see:
 - **▲ and ▼** inside a room mean it has an exit up or down to another floor.
 - **Solid lines** are exits both ways. **Dashed lines** go one way only.
 - **Gold text** is a place name (label).
+- **A small number under a room** is the Lich room it's matched to; a **?** in a dashed amber outline means no match. See [Lich room numbers](Room-Details.md#lich-room-numbers).
 - **Underneath** is the map's picture: roads, rivers, bridges and roofs (when 🖼 Picture is on).
 
 **Getting around:** the mouse wheel zooms in on the pointer. Drag with the **right** or **middle** mouse button, or hold **Space** and drag, to move the map. Press **F** to fit the floor to the window.
@@ -57,7 +58,9 @@ The panel shows whatever you've selected, and changes as you click:
 
 ![The map panel](images/map-panel.png)
 
-The map panel's **Check** section reads your map for problems: room numbers used twice, rooms with no title, exits leading to rooms that aren't on the map, and rooms with no exits at all. When it's happy it says **✓ N rooms, nothing to fix**.
+The map panel's **Check** section reads your map for problems: room numbers used twice, rooms with no title, exits leading to rooms that aren't on the map, and rooms with no exits at all. Each problem has a **Show** button that selects the rooms it means and brings them into view (going to their floor if they're on another one). A room with a problem also says so at the top of its own panel. When the map is happy it says **✓ N rooms, nothing to fix**.
+
+Below that, **Lich room numbers** says how many rooms are matched to Lich's map, with **Show unmatched** and **Choose Lich folder…** buttons.
 
 ## The status bar
 
@@ -67,9 +70,9 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 
 | Menu | Items |
 |---|---|
-| **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Show saved maps folder · Quit |
+| **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Show saved maps folder · Choose Lich folder… · Quit |
 | **Edit** | Undo · Redo · Select all rooms on this floor · Delete selected |
-| **View** | Fit map to window · **Light background** · full screen · developer tools |
+| **View** | Fit map to window · **Light background** · **Show Lich room numbers** · full screen · developer tools |
 | **Help** | How to use the editor · Check for updates… · About DaMaps Editor |
 
 **Help → How to use the editor** opens a short built-in guide (it also opens the first time you start the editor). Click **Got it** to close it.

@@ -42,9 +42,17 @@ That's on purpose. A map you've changed is only replaced if you choose **Update 
 
 The doorway points at a map you don't have. It still works for players. Run **⇩ Latest maps** to get the official maps, and the doorway's map will appear in the list.
 
+### A room shows a ? instead of a Lich number
+
+It didn't match any room in Lich's map. Compare its **Title** and **Description** with the game, character for character, and fix any difference; the number appears a moment later. Some rooms Lich simply doesn't have, and they stay a ?. They still work on the map, but players can't `;go2` to them. See [Lich room numbers](Room-Details.md#lich-room-numbers).
+
+### No Lich numbers show at all
+
+The map panel's **Lich room numbers** section says why. Usually Lich isn't in `C:\Ruby4Lich5\Lich5`: click **Choose Lich folder…** and pick the folder with `lich.rbw` in it. Also check **View → Show Lich room numbers** is ticked.
+
 ### Da'Maps puts me in the wrong room in Lichborne
 
-Check that room's **Title** and **Description** match the game exactly. If they do and Da'Maps still picks the wrong Lich room, type the right Lich room number in the room's **Lich room #** box.
+Find the room in the editor and look at its Lich number. If it's wrong, first check its **Title** and **Description** match the game exactly. If they do and Da'Maps still picks the wrong Lich room, type the right Lich room number in the room's **Lich room #** box.
 
 ### The editor's help says something different from this wiki
 
