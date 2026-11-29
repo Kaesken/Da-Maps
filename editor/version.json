@@ -1,8 +1,8 @@
 {
- "version": "1.3.12",
+ "version": "1.3.13",
  "electron": "45.2.2",
- "size": 910490,
- "sha256": "7ce71e2d7964bdfdc248f8f0ca2b5909d7c32da6ebc54df4b3962e84f76b9334",
- "notes": "Lines between rooms are coloured like Lichborne's: grey for compass moves, orange for climbs (blue in the light background), green for every other move.",
+ "size": 3696036,
+ "sha256": "72fbc9acd4087a1ac33a7f8a04b446bfdad716cde66ff3606aa16bee011fe2a7",
+ "notes": "Materials: place trees, plazas and market stalls, docks, ships, lakes and cemeteries on your map, then move, resize and turn them. They're painted into the map's picture.",
  "full": false
 }
