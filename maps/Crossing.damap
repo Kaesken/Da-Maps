@@ -3,7 +3,7 @@
  "version": 1,
  "id": "1",
  "name": "The Crossing",
- "file": "Crossing.xml",
+ "file": "Map1_Crossing.xml",
  "includes": [
   "Map1j_Market_Plaza.xml",
   "Map1l_Crossing_Amusement_Pier.xml",
