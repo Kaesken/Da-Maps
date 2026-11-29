@@ -1,8 +1,8 @@
 {
- "version": "1.3.11",
+ "version": "1.3.12",
  "electron": "45.2.2",
- "size": 905220,
- "sha256": "4e271e869834d6798d9a17d943eed38b4682a177f56699eadad19edcee2f0eef",
- "notes": "Preview: see your map the way Lichborne will show it, in its dark or light theme, before you send it in. Look only; click Update after changing the map. Also: Lich room numbers are drawn inside the rooms.",
+ "size": 910490,
+ "sha256": "7ce71e2d7964bdfdc248f8f0ca2b5909d7c32da6ebc54df4b3962e84f76b9334",
+ "notes": "Lines between rooms are coloured like Lichborne's: grey for compass moves, orange for climbs (blue in the light background), green for every other move.",
  "full": false
 }
