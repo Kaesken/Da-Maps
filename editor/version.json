@@ -1,8 +1,8 @@
 {
- "version": "1.3.22",
+ "version": "1.3.23",
  "electron": "45.2.2",
- "size": 3759899,
- "sha256": "dcf8e356431b806389e14e17a15827554367d026d0c67b18a0ffa96205d7e9c0",
- "notes": "Snap now starts at 5 and the editor remembers your choice. Rooms have an Indoor / Outdoor setting: Automatic (from Lich's map or the roof) or set by hand, which Lichborne will show in its Room panel.",
+ "size": 3760559,
+ "sha256": "66472c496cc1366de3afc6374bd2b62d8e6ff0ff707d46797e85c35debaec2f0",
+ "notes": "The help box that opens at start now has a \"Don't show this again\" option (Help → How to use the editor still opens it).",
  "full": false
 }
