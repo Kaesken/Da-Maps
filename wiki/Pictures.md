@@ -56,6 +56,30 @@ The Silver Swan Inn above has a four-room roof and a raised stair tower on its r
 
 <img src="images/raised-panel.png" alt="A raised room's panel" width="378">
 
+## Materials
+
+**🌳 Materials** (or **M**) opens a panel of pictures you can put on the map: the ones from the Da'Maps Clip Studio pack.
+
+| Group | What's in it |
+|---|---|
+| **Water** | Lakes and ponds |
+| **Plaza** | Plazas (one with a fountain), market stalls, tents and a cart |
+| **Docks** | Piers and docks of every shape |
+| **Other** | Cemeteries |
+| **Trees** | Single trees, a grove, an autumn tree and two treehouses |
+| **Transportation** | A ship, a ferry, an airship, a dirigible and a balloon |
+
+![Materials in the editor](images/materials.png)
+
+- **Click one, then click the map** to put it there. **Shift-click** to keep placing the same one (handy for trees). **Esc** stops.
+- With the **Select** tool, **drag** it to move it, drag a **corner** to resize it, and drag the **round handle** above it to turn it, in 15° steps (hold **Alt** to turn it freely). **[** and **]** turn it too, and the panel on the right has its size, turn and position as numbers.
+- **Duplicate** (or **Ctrl+D**) makes a copy beside it. **Bring to front** and **Send to back** decide which one is painted on top when two overlap.
+- Where they're painted: **water, plazas, docks and cemeteries go under the roads**, so a road can run across a plaza. **Trees and market stalls go over the roads**, under the roofs. **Ships and airships go on top** of everything.
+- To draw a selection box over a material, hold **Shift** while you drag.
+- With **🖼 Picture** off, materials show as dashed outlines.
+
+They become part of the picture, so make the picture again after placing or changing them. Lichborne only ever sees the finished picture.
+
 ## Making the picture
 
 When it looks right:

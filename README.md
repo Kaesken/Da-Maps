@@ -122,6 +122,11 @@ Plain JSON, one room per line, so a change reads as a normal diff.
   size, and a `stamp` the editor uses to tell when the picture is older than
   the map. A picture painted outside the editor (the Crossing's, by hand in
   Clip Studio) has no stamp, and the editor leaves it alone.
+- `materials` lists pictures placed on the map from the editor's materials
+  (trees, plazas, docks, ships, lakes, cemeteries): `item` (e.g.
+  `trees/tree-grove`), its centre `x`/`y`, floor `z`, an optional `scale`
+  (1 is its own size) and `rot` (degrees clockwise). Only the editor reads
+  them, to paint the picture; Lichborne just shows the picture.
 
 The file's own name doesn't matter; `file` inside it does.
 

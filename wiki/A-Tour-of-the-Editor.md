@@ -24,6 +24,7 @@ From left to right:
 | **Snap** | Rooms snap to this grid when you place or move them: Off, 5, 10 (the usual) or 20. Hold **Alt** to place freely. |
 | **⤢ Fit** (F) | Zooms to show the whole floor. |
 | **🖼 Picture** (P) | Shows or hides the painted picture under the rooms. |
+| **🌳 Materials** (M) | Trees, plazas, docks, ships, lakes and cemeteries to place on the map. See [Materials](Pictures.md#materials). |
 | **👁 Preview** | Opens the map the way Lichborne shows it. See [Preview](#preview) below. |
 | **⇩ Latest maps** | Downloads the newest official maps. See [Getting maps](Getting-Maps.md). |
 | **↶ ↷** | Undo (Ctrl+Z) and redo (Ctrl+Y). |
