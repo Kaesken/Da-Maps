@@ -1,8 +1,8 @@
 {
- "version": "1.3.17",
+ "version": "1.3.18",
  "electron": "45.2.2",
- "size": 3747121,
- "sha256": "8c05d2f975be431c357a708590287ae0426bfc57fc598b066441eed755b03971",
- "notes": "The Soft pool is now sharp, with the same water as the lakes.",
+ "size": 3754423,
+ "sha256": "63e1c24da530cf6a1e33b3bf05bf0ee32098362f451acccde6254b89135734b8",
+ "notes": "\"Doorway to\" is now \"Attach to Map\", and the Link name setting is gone (new maps get their own automatically). Pictures are named after your .damap file.",
  "full": false
 }
