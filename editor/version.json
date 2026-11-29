@@ -1,8 +1,8 @@
 {
- "version": "1.3.19",
+ "version": "1.3.20",
  "electron": "45.2.2",
- "size": 3756023,
- "sha256": "82f0ca562c75366a6277b6ee1f34e8377a837adb3453e4d68e24c4e97172070c",
- "notes": "Roads and dirt paths now make clean corners where they turn between north, south, east and west, and still curve smoothly everywhere else.",
+ "size": 3756826,
+ "sha256": "b7516d73cfe408e5e0a3747f36be798add1adffeb20b092bd0b828a04b0a2296",
+ "notes": "Straight stretches of road now stay perfectly straight, with only the angled stretches curving. The editor opens with Select chosen.",
  "full": false
 }
