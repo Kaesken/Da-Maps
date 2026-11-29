@@ -85,8 +85,7 @@ They become part of the picture, so make the picture again after placing or chan
 When it looks right:
 
 1. **Save** the map. The picture is saved beside it, so the map needs a home first. The editor saves for you if you forget.
-2. Click **empty space** to see the map's panel.
-3. Click **🖌 Make picture** in the toolbar (it's also in the **File** menu, and at the bottom of the map's panel). Saving alone doesn't make the picture: the note that pops up when you save tells you when it still needs making.
+2. Click **🖌 Make picture** in the toolbar (it's also in the **File** menu, and at the bottom of the map's panel). Saving alone doesn't make the picture: the note that pops up when you save tells you when it still needs making.
 
 The editor paints **every floor** that has paths or roofs and saves one picture per floor:
 
