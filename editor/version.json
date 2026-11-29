@@ -1,8 +1,8 @@
 {
- "version": "1.3.20",
+ "version": "1.3.21",
  "electron": "45.2.2",
- "size": 3756826,
- "sha256": "b7516d73cfe408e5e0a3747f36be798add1adffeb20b092bd0b828a04b0a2296",
- "notes": "Straight stretches of road now stay perfectly straight, with only the angled stretches curving. The editor opens with Select chosen.",
+ "size": 3756923,
+ "sha256": "1f47ca7eec9f9e49795db5428a3d622793d9532a27810090838f59cb59c88fd0",
+ "notes": "Place names now look the same in the editor as in Lichborne, so you can see when they'd overlap.",
  "full": false
 }
