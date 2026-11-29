@@ -115,8 +115,9 @@ Plain JSON, one room per line, so a change reads as a normal diff.
 - An exit's optional `surface` (`road`, `dirt`, `bridge`, `bridge-stone`,
   `river`) is what the path is drawn as in the picture, and a room's optional
   `building` puts it under a roof: linked rooms with a roof share one (the
-  value itself isn't used). A room's optional `raised` (an upper storey) gives
-  it its own roof, drawn standing on top of the roof it joins.
+  value itself isn't used). A room's optional `raised` (how many storeys up,
+  1 to 9; older files wrote `true`, meaning 1) gives it its own roof, drawn
+  standing on top of the roof it joins.
 - `art` lists each floor's picture: the file in `art/`, where its top-left
   corner sits in map units (`x`, `y`), its pixels per map unit (`scale`), its
   size, and a `stamp` the editor uses to tell when the picture is older than

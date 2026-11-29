@@ -76,7 +76,7 @@ Nothing about this is saved into the map. The numbers are worked out fresh, so i
 ## Picture
 
 - **Roof:** puts a roof on the room in the map's picture.
-- **Raised roof (upper storey):** shown when Roof is ticked. Gives the room its own roof on top of the roof it joins.
+- **Raise roof / Lower roof:** shown when Roof is ticked. Raise gives the room its own roof, standing on top of the roof it joins; raise again for another storey. Lower brings it down a storey.
 - **Path to #N:** one list per room this room is linked to, setting what the path between them is drawn as: plain link (not drawn), Road, Dirt path, Bridge (wood), Bridge (stone) or River. Hover over it to see which room #N is.
 
 All of this is explained on the [Pictures](Pictures.md) page.

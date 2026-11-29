@@ -54,7 +54,7 @@ Select several rooms and the side panel offers:
 | **Colour for all** | Gives every selected room the same colour, or none. |
 | **Floor → Move to** | Moves them all to another floor, including one just above or below. |
 | **Picture → Path between them** | Sets what every path between the selected rooms is drawn as. Shows *(mixed)* when they differ. |
-| **Give them a roof / No roof / Raise their roof** | Roofs for all of them. See [Pictures](Pictures.md#roofs). |
+| **Give them a roof / No roof / Raise their roof / Lower their roof** | Roofs for all of them. See [Pictures](Pictures.md#roofs). |
 | **Link them in a row** | Links each room to the next, in the order you selected them. |
 | **Unlink them** | Removes every exit between the selected rooms, both ways. Exits to other rooms stay. |
 | **Delete N rooms** | Deletes them, and every exit leading to them. |

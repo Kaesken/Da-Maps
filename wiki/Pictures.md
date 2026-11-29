@@ -33,6 +33,8 @@ There are three ways to set a surface:
 
 A bridge over a river: draw the river as its own chain of rooms passing under the road, and give the road's links across it **Bridge (wood)** or **Bridge (stone)**. Bridges are drawn above rivers, roads and dirt paths.
 
+**Bridges don't curve.** Roads, dirt paths and rivers bend smoothly through their rooms, but a bridge goes straight from room to room and turns at an angle, like a real one built of straight spans.
+
 ## Roofs
 
 Tick **Roof** on a room to put a roof on it. **Linked rooms with a roof share one roof**, shaped to all of them, with its ridge running from room to room. That's how a four-room inn gets one big roof instead of four little ones.
@@ -42,17 +44,19 @@ Tick **Roof** on a room to put a roof on it. **Linked rooms with a roof share on
 
 ## Raised roofs
 
-For an **upper storey**, like a tower or a taller wing, tick **Raised roof (upper storey)** on its rooms (it appears once Roof is ticked). Those rooms:
+For an **upper storey**, like a tower or a taller wing, click **Raise roof** on its rooms (it appears once Roof is ticked). Those rooms:
 
 - get **their own roof**, drawn standing **on top of** the roof they join, with a deeper shadow so it looks taller;
 - **stay linked** to the rest of the building;
 - sit **on** the lower roof, which carries on underneath them, so there's never a gap.
 
+Click **Raise roof** again for **another storey**: a tower on top of an upper floor, up to 9 storeys. Each one stands on the one below with a deeper shadow. **Lower roof** brings it down a storey; at the bottom it shares the roof of the rooms it joins again. The panel says how many storeys up the roof is.
+
 | Dark | Light background |
 |---|---|
 | ![Raised roof, dark](images/roofs-dark.png) | ![Raised roof, light](images/roofs-light.png) |
 
-The Silver Swan Inn above has a four-room roof and a raised stair tower on its right. To do several rooms at once, select them and click **Raise their roof** (or **Lower their roof**).
+The Silver Swan Inn above has a four-room roof and a raised stair tower on its right. To do several rooms at once, select them and click **Raise their roof** or **Lower their roof**; each click moves them all one storey.
 
 <img src="images/raised-panel.png" alt="A raised room's panel" width="378">
 

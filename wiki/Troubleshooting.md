@@ -32,7 +32,7 @@ You've moved rooms or changed paths or roofs since you made it. Click **Make pic
 
 ### Two buildings next to each other got one roof
 
-Linked rooms with a roof share one roof. Make sure the two buildings' rooms aren't linked directly to each other. Or, if one is an upper storey, tick **Raised roof** on it. See [Roofs](Pictures.md#roofs).
+Linked rooms with a roof share one roof. Make sure the two buildings' rooms aren't linked directly to each other. Or, if one is an upper storey, click **Raise roof** on it. See [Roofs](Pictures.md#roofs).
 
 ### Latest maps didn't replace a map I changed
 
