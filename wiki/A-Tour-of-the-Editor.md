@@ -79,7 +79,7 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 | **View** | Fit map to window · **Light background** · **Show Lich room numbers** · **Preview in Lichborne…** · full screen · developer tools |
 | **Help** | How to use the editor · Check for updates… · About DaMaps Editor |
 
-**Help → How to use the editor** opens a short built-in guide (it also opens the first time you start the editor). Click **Got it** to close it.
+**Help → How to use the editor** opens a short built-in guide (it also opens each time you start the editor). Click **Got it** to close it, and tick **Don't show this again** first if you'd rather it didn't open at start. You can always open it again from the Help menu.
 
 ![The built-in help](images/help.png)
 
