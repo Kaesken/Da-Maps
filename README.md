@@ -13,7 +13,7 @@ players without a new Lichborne release.
 
 ## What the DaMaps Editor does
 
-📖 **[The DaMaps Editor Wiki](wiki/README.md)** has the full guide, with screenshots: every tool, room details, floors, pictures, sharing your maps, shortcuts and troubleshooting.
+📖 **[The DaMaps Editor Wiki](wiki)** has the full guide, with screenshots: every tool, room details, floors, pictures, sharing your maps, shortcuts and troubleshooting.
 
 **DaMaps Editor** is a small Windows program for making and changing the maps
 behind Da'Maps.
