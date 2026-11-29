@@ -34,7 +34,7 @@ With the editor you can:
 3. Pick the **Room** tool (**R**) and click to place rooms. **Shift-click** places a room already linked to the one before it.
 4. Click a room with the **Select** tool (**V**) and fill in its **Title** and **Description** exactly as the game shows them.
 5. Pick a surface in the **as** list (Road, Dirt path…) and draw links with the **Link** tool (**L**). Tick **Roof** on rooms that are buildings.
-6. **Save** (**Ctrl+S**), click empty space, and press **Make picture**.
+6. **Save** (**Ctrl+S**) and click **🖌 Make picture** in the toolbar. Saving alone doesn't make the picture.
 7. Send the `.damap` file and its picture to the Da'Maps maintainer. See [Sharing your maps](Sharing-Your-Maps.md).
 
 Stuck? **Help → How to use the editor** inside the program has a short version of all this, and the [Troubleshooting](Troubleshooting.md) page covers the usual snags.

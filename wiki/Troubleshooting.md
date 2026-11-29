@@ -57,3 +57,7 @@ Find the room in the editor and look at its Lich number. If it's wrong, first ch
 ### The editor's help says something different from this wiki
 
 **Help → Check for updates…**. The wiki describes the newest version.
+
+### Nothing is saved in the art folder
+
+Saving the map doesn't make its picture. Click **🖌 Make picture** in the toolbar. If the map already uses a hand-painted picture (like the Crossing), it asks before replacing it: click **OK**, or nothing is written. The pictures go in the **art** folder beside your maps (**Show art folder** at the bottom of the map's panel opens it).
