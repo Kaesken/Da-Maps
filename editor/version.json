@@ -1,8 +1,8 @@
 {
- "version": "1.3.13",
+ "version": "1.3.14",
  "electron": "45.2.2",
- "size": 3696036,
- "sha256": "72fbc9acd4087a1ac33a7f8a04b446bfdad716cde66ff3606aa16bee011fe2a7",
- "notes": "Materials: place trees, plazas and market stalls, docks, ships, lakes and cemeteries on your map, then move, resize and turn them. They're painted into the map's picture.",
+ "size": 3766168,
+ "sha256": "8efc3b973c00f23ac7deb65d41be16f181c29e7fddb85f78ed638ab7ce4f255f",
+ "notes": "Lakes and ponds now have soft edges instead of a sandy shore, and there's a new Soft pool. Materials stay sharp in the editor, move instantly, and no longer slow the editor down when it starts.",
  "full": false
 }
