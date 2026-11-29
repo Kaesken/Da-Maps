@@ -23,6 +23,8 @@ Every link between two rooms can be drawn as one of:
 
 Linked rooms with the same surface become **one smooth curve** through all of them, not a string of straight pieces. Where roads meet, the straightest pair carries on through.
 
+**Roads and dirt paths turn sharply on the grid.** Where a road goes north, south, east or west and then turns onto another of those directions, it makes a clean corner, like a city street. Wherever it runs at an angle, it still curves smoothly. Rivers always curve.
+
 ![Road, wooden bridge and river, close up](images/bridge-dark.png)
 
 There are three ways to set a surface:
@@ -33,7 +35,7 @@ There are three ways to set a surface:
 
 A bridge over a river: draw the river as its own chain of rooms passing under the road, and give the road's links across it **Bridge (wood)** or **Bridge (stone)**. Bridges are drawn above rivers, roads and dirt paths.
 
-**Bridges don't curve.** Roads, dirt paths and rivers bend smoothly through their rooms, but a bridge goes straight from room to room and turns at an angle, like a real one built of straight spans.
+**Bridges don't curve.** A bridge goes straight from room to room and turns at an angle, like a real one built of straight spans.
 
 ## Roofs
 
