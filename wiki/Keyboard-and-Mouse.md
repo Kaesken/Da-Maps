@@ -19,9 +19,9 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 |---|---|---|
 | Click a room | any but Link | Select it |
 | Click a room that's already selected | Select or Room | With several selected: keep just that one. In Room mode with only it selected: deselect it. |
-| Shift-click or Ctrl-click a room | Select or Room | Add it to the selection, or take it out |
-| Drag a room | Select or Room | Move it, and every other selected room with it |
-| Drag on empty space | Select | Select every room in the box |
+| Shift-click or Ctrl-click a room or place name | Select or Room | Add it to the selection, or take it out |
+| Drag a room | Select or Room | Move it, and every other selected room and place name with it |
+| Drag on empty space | Select | Select every room and place name in the box |
 | Shift-drag on empty space | Select | Add the rooms in the box to the selection |
 | Click empty space | Room | Place a room |
 | Shift-click empty space | Room | Place a room linked to the one you had selected |

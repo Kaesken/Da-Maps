@@ -13,9 +13,10 @@ The everyday tool.
 - **Click a room** to select it and edit it in the side panel.
 - **Click empty space** to select nothing and see the map's own settings.
 - **Drag a room** to move it. If several rooms are selected, dragging any of them moves them **all**, and they all stay selected.
-- **Drag on empty space** to draw a box. Every room inside it is selected.
-- **Shift-click** (or **Ctrl-click**) a room to add it to the selection, or take it out again. **Shift-drag** a box to add more rooms to what's already selected.
-- **With several selected, click one of them** (without dragging) to keep just that one.
+- **Drag on empty space** to draw a box. Every room inside it is selected, and so is every **place name** whose top-left corner is inside it, so you can move a whole area, names and all.
+- **Shift-click** (or **Ctrl-click**) a room or a place name to add it to the selection, or take it out again. **Shift-drag** a box to add more rooms to what's already selected.
+- **With several selected, click one of them** (without dragging) to keep just that one. Click a selected place name that way to edit its text.
+- Selected rooms and place names move, nudge (arrow keys) and delete together.
 - **Esc** selects nothing.
 - **Ctrl+A** selects every room on the floor you're looking at.
 
