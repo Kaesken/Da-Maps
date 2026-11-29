@@ -82,10 +82,10 @@ They become part of the picture, so make the picture again after placing or chan
 
 ## Making the picture
 
-When it looks right:
+When it looks right, **save** (**Ctrl+S**). The picture is made for you: a moment after the map is saved, every floor whose roads, roofs or materials changed is painted and saved in the **art** folder, and a note says **✓ Picture saved**. A big map like the Crossing takes a few seconds.
 
-1. **Save** the map. The picture is saved beside it, so the map needs a home first. The editor saves for you if you forget.
-2. Click **🖌 Make picture** in the toolbar (it's also in the **File** menu, and at the bottom of the map's panel). Saving alone doesn't make the picture: the note that pops up when you save tells you when it still needs making.
+- If the map uses a **hand-painted picture** (like the Crossing), saving asks once whether to replace it with the editor's. Say **OK** and it does, now and every time you save. Say **Cancel** and the hand-painted picture stays until you click **🖌 Make picture**.
+- **🖌 Make picture** (toolbar or **File** menu) paints every floor again, changed or not.
 
 The editor paints **every floor** that has paths or roofs and saves one picture per floor:
 

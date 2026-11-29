@@ -60,4 +60,4 @@ Find the room in the editor and look at its Lich number. If it's wrong, first ch
 
 ### Nothing is saved in the art folder
 
-Saving the map doesn't make its picture. Click **🖌 Make picture** in the toolbar. If the map already uses a hand-painted picture (like the Crossing), it asks before replacing it: click **OK**, or nothing is written. The pictures go in the **art** folder beside your maps (**Show art folder** at the bottom of the map's panel opens it).
+The picture is painted when you save, a moment after the map itself (look for **✓ Picture saved**). If the map uses a hand-painted picture (like the Crossing), saving asks first; if you clicked **Cancel**, nothing is written until you click **🖌 Make picture** in the toolbar. The pictures go in the **art** folder beside your maps (**Show art folder** at the bottom of the map's panel opens it).
