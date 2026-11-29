@@ -96,7 +96,7 @@ The editor paints **every floor** that has paths or roofs and saves one picture 
 | | |
 |---|---|
 | **Where** | An `art` folder beside your maps (`Documents\DaMaps\art`). If your map is in the Da'Maps repository's `maps` folder, it's the repository's own `art` folder. **Show art folder** opens it. |
-| **Named** | After the map's link name: `Riverbend.webp`, or `Riverbend@1.webp`, `Riverbend@-1.webp`… when there are several floors. |
+| **Named** | After the map's `.damap` file: `Riverbend.webp`, or `Riverbend@1.webp`, `Riverbend@-1.webp`… when there are several floors. |
 | **Format** | WebP, transparent wherever nothing is drawn, so the map's background shows through. Small enough for players to download quickly. |
 
 The map remembers its pictures. Save the map afterwards (the editor does this for you).

@@ -48,7 +48,7 @@ The coloured squares give a room a meaning on the map, using the same colours as
 ## Extra
 
 - **Other names:** other names people search for this room by, one per line. A shop's name is a good one: *general store* for *Mirela's General Store*.
-- **Doorway to:** makes the square a **doorway onto another map** (it gets a pink dashed outline). Pick the map from the list, which shows the maps in your maps folder by name. **Open** jumps straight to that map. A doorway to a map you don't have shows as *(not in your map folder)*. It still works for players, the editor just can't open it for you.
+- **Attach to Map:** attaches the square to **another map** (it gets a pink dashed outline), and players click it to open that map. Pick the map from the list, which shows the maps in your maps folder by name. **Open** jumps straight to that map. A map you don't have shows as *(not in your map folder)*. It still works for players, the editor just can't open it for you.
 
   <img src="images/doorway.png" alt="A doorway room" width="378">
 

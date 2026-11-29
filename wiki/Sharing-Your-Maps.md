@@ -11,9 +11,9 @@ Run through this quick list:
 1. **Titles and descriptions** are copied from the game exactly. They're how Da'Maps knows where a player is.
 2. **The map's panel says ✓ nothing to fix.** Click empty space to see its **Check** section. Fix anything it lists: rooms without titles, exits to rooms that don't exist, rooms with no exits, room numbers used twice.
 3. **Rooms match Lich.** The map's panel says how many rooms matched Lich's map; **Show unmatched** finds the rest. Fix the titles and descriptions you can.
-4. **Doorways** point at the right maps.
+4. **Squares attached to other maps** (Attach to Map) point at the right maps.
 5. **The picture is up to date**, if the map has one. Saving keeps it up to date; if the panel still says it's older than the map, click **🖌 Make picture**.
-6. **The link name and map id** are unchanged, if you edited an existing map. Doorways on other maps depend on the link name.
+6. **The map id** is unchanged, if you edited an existing map.
 7. **Look at it in 👁 Preview**, in both the dark and the light background. That's how players will see it.
 8. **Save.**
 

@@ -38,9 +38,9 @@ Linked rooms with a roof share one roof. Make sure the two buildings' rooms aren
 
 That's on purpose. A map you've changed is only replaced if you choose **Update and replace my changed maps**. See [Latest maps](Getting-Maps.md#-latest-maps).
 
-### A doorway says "(not in your map folder)"
+### Attach to Map says "(not in your map folder)"
 
-The doorway points at a map you don't have. It still works for players. Run **⇩ Latest maps** to get the official maps, and the doorway's map will appear in the list.
+The square is attached to a map you don't have. It still works for players. Run **⇩ Latest maps** to get the official maps, and the doorway's map will appear in the list.
 
 ### A room shows a ? instead of a Lich number
 

@@ -39,7 +39,7 @@ This is where you draw. What you see:
 
 - **Squares** are rooms. A coloured square has a room colour (a shop, a healer…). See [Room details](Room-Details.md#colour).
 - **A blue outline** means the room is selected.
-- **A pink dashed outline** is a doorway to another map.
+- **A pink dashed outline** is a square attached to another map (**Attach to Map**).
 - **▲ and ▼** inside a room mean it has an exit up or down to another floor.
 - **Solid lines** are exits both ways. **Dashed lines** go one way only.
 - **Line colours** match Lichborne's: **grey** for compass moves (n, ne, e…), **orange** for a climb, **green** for any other move (go, up, down, out, swim…). With Light background on, climbs are blue.
@@ -55,7 +55,7 @@ The panel shows whatever you've selected, and changes as you click:
 
 | You've selected | The panel shows |
 |---|---|
-| Nothing (click empty space) | **The map's own settings**: its name, link name, map id, a health check, and the picture controls. |
+| Nothing (click empty space) | **The map's own settings**: its name, map id, a health check, and the picture controls. |
 | One room | **That room**: title, description, colour, position, extras, picture, and its exits. See [Room details](Room-Details.md). |
 | Several rooms | **Things to do to all of them**: colour, floor, paths, roofs, linking, unlinking, deleting. |
 | A place name | Its text and position, and a delete button. |

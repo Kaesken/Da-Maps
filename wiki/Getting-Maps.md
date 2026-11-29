@@ -29,7 +29,7 @@ When it's done it tells you how many maps were updated and where they are.
 
 ### How it knows which map is which
 
-People rename their `.damap` files, so the editor doesn't go by file name. It goes by the map's **link name**, which is stored inside the file (see [The map's own settings](#the-maps-own-settings) below). And it remembers what each official map looked like when you downloaded it, which is how it can tell a map **you** changed from one that was only changed on GitHub.
+People rename their `.damap` files, so the editor doesn't go by file name. It goes by a hidden **link key** stored inside each map (for older maps it looks like `Map1_Crossing.xml`, a name kept from the Genie maps they came from). The editor doesn't show it and you never need to touch it. And it remembers what each official map looked like when you downloaded it, which is how it can tell a map **you** changed from one that was only changed on GitHub.
 
 ### When an official map is renamed
 
@@ -69,7 +69,6 @@ Click empty space on the map to see the map's settings in the side panel:
 | Setting | What it is |
 |---|---|
 | **Name** | The map's name as players see it, e.g. *Riverbend*. |
-| **Link name** | How Da'Maps and other maps' doorways know this map, e.g. `Riverbend.xml`. **Not** the file name. |
 | **Map id** | A short id Lichborne uses behind the scenes to tell maps apart and to remember where you were on each one. Players never see it or need to know it. Every map needs a different one. |
 
-You can rename the `.damap` file however you like. **On an existing map, leave the link name and map id as they are**: doorways on other maps point at the link name, and changing it breaks them.
+You can rename the `.damap` file and change the map's **Name** however you like. **On an existing map, leave the map id as it is.** A new map is given its own hidden link key when you first save it, so squares on other maps can be attached to it.
