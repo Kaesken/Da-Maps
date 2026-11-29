@@ -8,7 +8,8 @@ With the editor you can:
 
 - **Draw maps**: place rooms, link them with exits, name places, and stack floors for upstairs and cellars.
 - **Fill in room details**: in-game titles and descriptions (how Da'Maps knows where you are), colours, doorways to other maps, and exits like "go door".
-- **Paint the map's picture**: roads, dirt paths, bridges, rivers and roofs, drawn with hand-made brushes and shown to players under the rooms.
+- **Paint the map's picture**: roads, dirt paths, bridges, rivers and roofs, drawn with hand-made brushes and shown to players under the rooms, plus **materials** you place yourself: trees, plazas and market stalls, docks, ships, lakes and cemeteries.
+- **Preview it**: see the map exactly as Lichborne will show it, in its dark or light theme, before you share it.
 - **Stay up to date**: grab the newest official maps with one click, and update the editor itself from inside it.
 
 ## Pages
@@ -21,7 +22,7 @@ With the editor you can:
 | [Drawing a map](Drawing-a-Map.md) | The four tools, placing and linking rooms, unlinking, selecting, moving, place names |
 | [Room details](Room-Details.md) | Titles, descriptions, colours, doorways, Lich room numbers, the exits table |
 | [Floors](Floors.md) | Upstairs, downstairs, and moving rooms between floors |
-| [Pictures](Pictures.md) | Roads, rivers, bridges, roofs, raised roofs, **Make picture**, the light background |
+| [Pictures](Pictures.md) | Roads, rivers, bridges, roofs, raised roofs, **materials**, **Make picture**, the light background |
 | [Sharing your maps](Sharing-Your-Maps.md) | Getting your map into Da'Maps for everyone |
 | [Keyboard and mouse](Keyboard-and-Mouse.md) | Every shortcut on one page |
 | [Troubleshooting](Troubleshooting.md) | Common questions and fixes |

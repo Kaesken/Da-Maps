@@ -43,7 +43,7 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 
 | Key | Does |
 |---|---|
-| **Ctrl+S** | Save |
+| **Ctrl+S** | Save (works even with the cursor in a text box; a note pops up at the bottom when it's saved) |
 | **Ctrl+Shift+S** | Save as |
 | **Ctrl+O** | Open a map |
 | **Ctrl+N** | New map |
