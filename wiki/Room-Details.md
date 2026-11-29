@@ -58,12 +58,12 @@ The coloured squares give a room a meaning on the map, using the same colours as
 
 Da'Maps finds every room's place in Lich's own map, so it can walk you there with `;go2` and show what Lich knows about it. The editor shows you the result:
 
-- **The small number under each room** is the Lich room it matches. It's worked out exactly the way Lichborne does it, from the room's title, description and exits, so what you see in the editor is what players get.
+- **The small number on each room** is the Lich room it matches. It's worked out exactly the way Lichborne does it, from the room's title, description and exits, so what you see in the editor is what players get.
 - **A ? with a dashed amber outline** means the room didn't match any Lich room. Usually its title or description doesn't quite match the game; fix that and the number appears. If Lich itself doesn't know the room, it will stay a ?, and that's fine: players still see it, they just can't `;go2` to it.
 - **An amber number** is one you typed into **Lich room #** yourself.
 - **The room's panel** says it in words: *Matched to Lich room #752: The Crossing, Lunat Shade Road.*
 
-![Lich room numbers under the rooms of the Crossing, with a few unmatched rooms](images/lich-numbers.png)
+![Lich room numbers on the rooms of the Crossing, with a few unmatched rooms](images/lich-numbers.png)
 
 <img src="images/lich-room-panel.png" alt="A room's panel with its matched Lich room" width="366">
 

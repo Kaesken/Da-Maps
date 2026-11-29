@@ -40,7 +40,7 @@ This is where you draw. What you see:
 - **▲ and ▼** inside a room mean it has an exit up or down to another floor.
 - **Solid lines** are exits both ways. **Dashed lines** go one way only.
 - **Gold text** is a place name (label).
-- **A small number under a room** is the Lich room it's matched to; a **?** in a dashed amber outline means no match. See [Lich room numbers](Room-Details.md#lich-room-numbers).
+- **A small number on a room** is the Lich room it's matched to; a **?** in a dashed amber outline means no match. See [Lich room numbers](Room-Details.md#lich-room-numbers).
 - **Underneath** is the map's picture: roads, rivers, bridges and roofs (when 🖼 Picture is on).
 
 **Getting around:** the mouse wheel zooms in on the pointer. Drag with the **right** or **middle** mouse button, or hold **Space** and drag, to move the map. Press **F** to fit the floor to the window.
