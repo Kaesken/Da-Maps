@@ -59,4 +59,5 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 | **P** | Show or hide the picture |
 | **M** | Show or hide the materials |
 | **[** / **]** | Turn the selected material 15° |
-| **Ctrl+D** | Copy the selected material |
+| **Ctrl+C** / **Ctrl+V** | Copy the selected material / paste it where the pointer is, the same size and turn |
+| **Ctrl+D** | Duplicate the selected material beside itself |
