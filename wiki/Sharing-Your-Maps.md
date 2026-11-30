@@ -31,3 +31,9 @@ Send them to the Da'Maps maintainer. If you're comfortable with GitHub, you can 
 - **Players** get it the next time they click **Update** in Lichborne's Da'Maps view (or **Download Da'Maps** the first time).
 - **Other editors** get it through **⇩ Latest maps**.
 - **You** get the official copy through **⇩ Latest maps** too. If your copy matches, nothing changes; if the maintainer adjusted it, you'll see it listed as updated.
+
+## Using a map in Genie
+
+**File → Save as Genie map (.xml)…** saves the map as a Genie client map, ready for Genie's **Maps** folder. It's named after the map's link key (for example `Map1_Crossing.xml`) so it replaces Genie's own copy of that map, but you can pick any name.
+
+What's in it: every room with its title, descriptions, other names, colour, position, floor and exits; the place names; and squares attached to other maps (Genie opens those maps from them). What isn't: the picture (roads, roofs, bridges, materials) and the Lich room numbers, which Genie doesn't use. Your `.damap` isn't changed.

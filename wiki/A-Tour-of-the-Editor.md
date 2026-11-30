@@ -75,7 +75,7 @@ Along the bottom of the map: how many rooms are on this floor, how many in the w
 
 | Menu | Items |
 |---|---|
-| **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Show saved maps folder · Choose Lich folder… · Quit |
+| **File** | New map · Open… · Import Genie map… · Get latest maps… · Save · Save as… · Save as Genie map (.xml)… · Show saved maps folder · Choose Lich folder… · Quit |
 | **Edit** | Undo · Redo · Select all rooms on this floor · Delete selected |
 | **View** | Fit map to window · **Light background** · **Show Lich room numbers** · **Preview in Lichborne…** · full screen · developer tools |
 | **Help** | How to use the editor · Check for updates… · About DaMaps Editor |
