@@ -25,10 +25,10 @@ Rooms that sit on top of each other (the upstairs of an inn, a cellar, the level
 
 To start a floor **below** the ground floor, select a room and type **-1** in its **Floor** box (or select several rooms and use **Floor → Move to**).
 
-## Moving rooms to another floor
+## Moving rooms and place names to another floor
 
-- **One room:** type the floor number in its **Floor** box.
-- **Several rooms:** select them, then pick a floor in **Floor → Move to**. The list includes the floors just above and below the one you're on, even if they're still empty.
+- **One room or place name:** type the floor number in its **Floor** box.
+- **Several:** select them (rooms, place names or both), then pick a floor in **Floor → Move to**. Everything selected moves together. The list includes the floors just above and below the one you're on, even if they're still empty.
 
 ## Linking floors together
 
