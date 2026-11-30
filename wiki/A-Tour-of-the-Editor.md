@@ -27,6 +27,7 @@ From left to right:
 | **🖌 Make picture** | Paints every floor again. Saving already paints the floors that changed. See [Pictures](Pictures.md). |
 | **🌳 Materials** (M) | Trees, plazas, docks, ships, lakes and cemeteries to place on the map. See [Materials](Pictures.md#materials). |
 | **👁 Preview** | Opens the map the way Lichborne shows it. See [Preview](#preview) below. |
+| **Find room # or name** | Type a room # on this map, a Lich room #, or part of a title (or press **Ctrl+F**). Pick a result to jump to that room. A number no room on the map has finds the exits that lead to it, so you can track down a missing room. |
 | **⇩ Latest maps** | Downloads the newest official maps. See [Getting maps](Getting-Maps.md). |
 | **↶ ↷** | Undo (Ctrl+Z) and redo (Ctrl+Y). |
 | **Save** | Saves the map (Ctrl+S). |

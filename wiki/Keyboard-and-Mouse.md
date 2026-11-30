@@ -45,6 +45,7 @@ Everything on one page. Letter shortcuts work whenever the cursor isn't in a tex
 |---|---|
 | **Ctrl+S** | Save (works even with the cursor in a text box; a note pops up at the bottom when it's saved) |
 | **Ctrl+Shift+S** | Save as |
+| **Ctrl+F** | Find a room: by room #, Lich room # or part of its title |
 | **Ctrl+O** | Open a map |
 | **Ctrl+N** | New map |
 | **Ctrl+Z** | Undo |
