@@ -18,6 +18,7 @@ Rooms that sit on top of each other (the upstairs of an inn, a cellar, the level
 
 - Use the **Floor** list in the toolbar. Each floor shows how many rooms it has, e.g. *Up 1 (2)*.
 - Or press **Page Up** and **Page Down**.
+- The view stays where it is when any of the new floor is on screen, so a floor drawn over the one you were on lines up with it. If none of it is on screen, the view slides (same zoom) to centre that floor. Lichborne will do the same once this reaches a release.
 
 ## Adding a floor
 
