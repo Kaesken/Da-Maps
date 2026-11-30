@@ -1,8 +1,8 @@
 {
- "version": "1.3.26",
+ "version": "1.3.27",
  "electron": "45.2.2",
- "size": 3763719,
- "sha256": "b612beecb2d835dc259c90bc898eace9727f04bcecdbc88247a841274cb5cafc",
- "notes": "Place names can move between floors (their own Floor box, or Floor → Move to with rooms), and a selection box now picks up a place name it touches anywhere.",
+ "size": 3765263,
+ "sha256": "a68d8a462698c69684a2a9c037803eb42dd08226a1fc2d9913f4657f87d7bb06",
+ "notes": "Roads and dirt paths are drawn straight from room to room with clean corners (only rivers curve), and switching floors keeps your view, sliding it into the middle only when the new floor is off screen.",
  "full": false
 }
